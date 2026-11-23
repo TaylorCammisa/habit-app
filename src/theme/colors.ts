@@ -92,6 +92,6 @@ export const habitColors = {
   coral: { light: palette.coral600, dark: palette.coral300 },
   amber: { light: palette.amber700, dark: palette.amber400 },
   slate: { light: palette.slate600, dark: palette.slate300 },
-} as const;
+} satisfies Record<string, { light: string; dark: string }>;
 
 export type HabitColorId = keyof typeof habitColors;
