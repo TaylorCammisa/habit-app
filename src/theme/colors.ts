@@ -1,4 +1,6 @@
 const palette = {
+  black: "#000000",
+  blackA40: "#00000066",
   white: "#ffffff",
   neutral50: "#f2f6f0",
   neutral100: "#eef4ef",
@@ -9,6 +11,7 @@ const palette = {
   neutral850: "#1b271e",
   neutral900: "#18241a",
   neutral950: "#121a14",
+  neutral950A12: "#121a141f",
   green100: "#d5eddc",
   green400: "#7fcb98",
   green700: "#2f7a4d",
@@ -41,6 +44,7 @@ const palette = {
 export type ThemeColors = {
   background: string;
   primary: string; //Buttons, completed state
+  shadow: string;
   surface: string; //Cards, inputs
   border: string;
   text: string;
@@ -56,6 +60,7 @@ export type ThemeColors = {
 export const lightColors: ThemeColors = {
   background: palette.neutral50,
   primary: palette.green700,
+  shadow: palette.neutral950A12,
   surface: palette.white,
   border: palette.neutral200,
   text: palette.neutral900,
@@ -71,6 +76,7 @@ export const lightColors: ThemeColors = {
 export const darkColors: ThemeColors = {
   background: palette.neutral950,
   primary: palette.green400,
+  shadow: palette.blackA40,
   surface: palette.neutral850,
   border: palette.neutral800,
   text: palette.neutral100,
